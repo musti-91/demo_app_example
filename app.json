@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "demo_app",
+    "slug": "demo_app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "src/assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "demoapp",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.demo-app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "src/assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.anonymous.demo_app"
+    },
+    "plugins": [
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#ffffff",
+          "image": "src/assets/images/splash-icon.png"
+        }
+      ]
+    ]
+  }
+}
